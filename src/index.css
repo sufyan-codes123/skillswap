@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  --ss-canvas: #f7f8fc;
+  --ss-surface: #ffffff;
+  --ss-surface-muted: #f1f3f9;
+  --ss-ink: #14172b;
+  --ss-ink-secondary: #4b526d;
+  --ss-muted: #6c738d;
+  --ss-border: #e4e7f1;
+  --ss-brand: #3730a3;
+  --ss-brand-hover: #2e278c;
+  --ss-brand-soft: #eef0ff;
+  --ss-teal: #0f766e;
+  --ss-teal-soft: #e6f6f4;
+  --ss-amber: #b45309;
+  --ss-amber-soft: #fef5e3;
+  --ss-danger: #dc2626;
+  --ss-danger-soft: #fef2f2;
+}
+
+body {
+  font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--ss-canvas);
+  color: var(--ss-ink);
+  font-size: 15px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  color: var(--ss-ink);
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.ss-mono, .tabular-nums {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
